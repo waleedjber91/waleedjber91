@@ -294,12 +294,58 @@ function addContactLinkedInLink() {
   actionRow.append(link);
 }
 
+function addWhoWeServeCard() {
+  const heading = [...document.querySelectorAll("#root main h2")].find(
+    (element) => element.textContent.trim() === "Who We Serve",
+  );
+  const section = heading?.closest("section");
+  const grid = section?.querySelector(".grid");
+  if (!section || !grid) return;
+
+  section.dataset.audienceSection = "true";
+  grid.dataset.audienceGrid = "true";
+  grid.classList.add("lg:grid-cols-4");
+  if (grid.querySelector('[data-audience-card="car-rental"]')) return;
+
+  const card = grid.querySelector('[data-slot="card"]')?.cloneNode(true);
+  const title = card?.querySelector('[data-slot="card-title"]');
+  const description = card?.querySelector('[data-slot="card-content"] p');
+  const icon = card?.querySelector("svg");
+  if (!card || !title || !description || !icon) return;
+
+  card.dataset.audienceCard = "car-rental";
+  title.textContent = "Car Rental & Mobility";
+  description.textContent =
+    "Empowering car rental, leasing, limousine, and vehicle auction businesses with smart digital solutions.";
+  icon.classList.remove("lucide-building2", "lucide-building-2");
+  icon.classList.add("lucide-car-front");
+  icon.innerHTML = `
+    <path d="M19 17h2l.64-2.54a6 6 0 0 0-4.65-7.3 6 6 0 0 0-1.23-.13H8.24a6 6 0 0 0-5.88 4.81L2 14l2 3h2"></path>
+    <path d="M14 17H9"></path>
+    <circle cx="6.5" cy="17.5" r="2.5"></circle>
+    <circle cx="16.5" cy="17.5" r="2.5"></circle>
+  `;
+  grid.append(card);
+}
+
+function removeWhoWeServeCard() {
+  document.querySelectorAll('[data-audience-card="car-rental"]').forEach((card) => card.remove());
+  document.querySelectorAll('[data-audience-grid="true"]').forEach((grid) => {
+    grid.classList.remove("lg:grid-cols-4");
+    delete grid.dataset.audienceGrid;
+  });
+  document.querySelectorAll('[data-audience-section="true"]').forEach((section) => {
+    delete section.dataset.audienceSection;
+  });
+}
+
 function updatePage() {
   const path = normalizedPath(location.pathname);
   const page = pages[path];
   if (!page) {
     document.querySelector("#services-faq")?.remove();
-      document.querySelector('[data-contact-linkedin="true"]')?.remove();
+    document.querySelector('[data-contact-linkedin="true"]')?.remove();
+    removeWhoWeServeCard();
     return;
   }
 
@@ -347,6 +393,12 @@ function updatePage() {
     addContactLinkedInLink();
   } else {
     document.querySelector('[data-contact-linkedin="true"]')?.remove();
+  }
+
+  if (path === "/") {
+    addWhoWeServeCard();
+  } else {
+    removeWhoWeServeCard();
   }
 
   document.querySelectorAll("#root main img").forEach((image) => {

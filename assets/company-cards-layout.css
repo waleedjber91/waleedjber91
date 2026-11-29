@@ -1,4 +1,18 @@
 @media (min-width: 1024px) {
+  [data-audience-grid="true"] {
+    gap: 16px;
+  }
+
+  [data-audience-grid="true"] [data-slot="card"] {
+    gap: 16px;
+    padding-block: 20px;
+  }
+
+  [data-audience-grid="true"] [data-slot="card-header"],
+  [data-audience-grid="true"] [data-slot="card-content"] {
+    padding-inline: 16px;
+  }
+
   main section:has(img[alt="EZinsure logo"]) .grid.max-w-5xl {
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 24px;
