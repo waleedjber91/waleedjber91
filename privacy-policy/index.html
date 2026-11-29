@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-M7LWPZK3"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Privacy Policy for Integro Systems." />
+    <title>Privacy Policy | Integro Systems</title>
+    <script>
+      try {
+        const savedTheme = localStorage.getItem("theme");
+        document.documentElement.dataset.theme =
+          savedTheme === "dark" || savedTheme === "light"
+            ? savedTheme
+            : window.matchMedia("(prefers-color-scheme: dark)").matches
+              ? "dark"
+              : "light";
+      } catch {
+        document.documentElement.dataset.theme = window.matchMedia("(prefers-color-scheme: dark)").matches
+          ? "dark"
+          : "light";
+      }
+      document.documentElement.classList.toggle(
+        "dark",
+        document.documentElement.dataset.theme === "dark"
+      );
+    </script>
+    <style>
+      :root {
+        color-scheme: light;
+        --background: #ffffff;
+        --foreground: #21262d;
+        --card: #ffffff;
+        --muted: #f3f4f6;
+        --muted-foreground: #68717d;
+        --border: #d9dde3;
+        --primary: #00a6cc;
+        --secondary: #f3f4f6;
+      }
+
+      :root[data-theme="dark"] {
+        color-scheme: dark;
+        --background: #10151a;
+        --foreground: #f2f6fa;
+        --card: #181e24;
+        --muted: #1e252d;
+        --muted-foreground: #a1aab5;
+        --border: #29323b;
+        --primary: #1ac4ed;
+        --secondary: #1e252d;
+      }
+
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--background);
+        color: var(--foreground);
+        font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        line-height: 1.65;
+      }
+      a { color: inherit; text-decoration: none; }
+      a:hover { color: var(--primary); }
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        width: 100%;
+        border-bottom: 1px solid var(--border);
+        background: color-mix(in srgb, var(--background) 95%, transparent);
+        backdrop-filter: blur(12px);
+      }
+      .header-inner, main, .footer-inner {
+        width: min(100% - 2rem, 72rem);
+        margin-inline: auto;
+      }
+      .header-inner {
+        height: 4rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: .5rem;
+        font-size: 1.25rem;
+        font-weight: 700;
+        white-space: nowrap;
+      }
+      .brand img { width: 2rem; height: 2rem; }
+      .main-nav, .header-actions { display: none; }
+      .main-nav { align-items: center; gap: .25rem; }
+      .nav-link {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: .375rem;
+        padding: .5rem .75rem;
+        font-size: .875rem;
+        font-weight: 500;
+      }
+      .header-actions, .mobile-controls { align-items: center; gap: .5rem; }
+      .header-actions { gap: .5rem; }
+      .theme-toggle, .menu-toggle {
+        width: 2.25rem;
+        height: 2.25rem;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border: 0;
+        border-radius: .375rem;
+        background: transparent;
+        color: var(--foreground);
+        font-size: 1.1rem;
+        cursor: pointer;
+      }
+      .theme-toggle:hover, .menu-toggle:hover { background: var(--secondary); }
+      .button-link {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 2.5rem;
+        border-radius: .375rem;
+        padding: .5rem 1rem;
+        background: var(--primary);
+        color: #fff;
+        font-size: .875rem;
+        font-weight: 500;
+      }
+      .button-link:hover { color: #fff; filter: brightness(.94); }
+      .mobile-controls { display: flex; }
+      .mobile-nav {
+        position: absolute;
+        top: 4rem;
+        right: 0;
+        width: min(22rem, 85vw);
+        padding: 1.5rem;
+        border: 1px solid var(--border);
+        border-radius: 0 0 0 .75rem;
+        background: var(--card);
+        box-shadow: 0 12px 30px rgb(0 0 0 / .15);
+      }
+      .mobile-nav[hidden] { display: none; }
+      .mobile-nav nav { display: flex; flex-direction: column; gap: .75rem; }
+      .mobile-nav .nav-link { justify-content: flex-start; }
+      main { padding-block: 3.5rem 5rem; }
+      .intro { margin-bottom: 2rem; }
+      h1 { margin: 0 0 .4rem; font-size: clamp(2rem, 5vw, 2.75rem); line-height: 1.2; }
+      .updated { margin: 0; color: var(--muted-foreground); }
+      .document {
+        padding: clamp(1.25rem, 4vw, 2.5rem);
+        border: 1px solid var(--border);
+        border-radius: .75rem;
+        background: var(--card);
+      }
+      section + section { margin-top: 2rem; }
+      h2 { margin: 0 0 .65rem; font-size: 1.25rem; line-height: 1.4; }
+      p { margin: .55rem 0; }
+      ul { margin: .5rem 0; padding-left: 1.5rem; }
+      li { padding-left: .2rem; margin-block: .3rem; }
+      footer {
+        border-top: 1px solid var(--border);
+        background: var(--card);
+      }
+      .footer-inner { padding-block: 3rem; }
+      .footer-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+      .footer-brand { font-size: 1.125rem; }
+      .footer-description {
+        margin-top: 1rem;
+        color: var(--muted-foreground);
+        font-size: .875rem;
+      }
+      .footer-column h2 {
+        margin: 0 0 1rem;
+        font-size: .875rem;
+        font-weight: 600;
+      }
+      .footer-list {
+        display: flex;
+        flex-direction: column;
+        gap: .5rem;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        color: var(--muted-foreground);
+        font-size: .875rem;
+      }
+      .contact-list { gap: .75rem; }
+      .contact-row { display: flex; align-items: flex-start; gap: .5rem; }
+      .contact-icon { width: 1rem; height: 1rem; margin-top: .2rem; flex: 0 0 auto; }
+      .locations { display: flex; flex-direction: column; gap: .25rem; }
+      .footer-bottom {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        margin-top: 3rem;
+        padding-top: 2rem;
+        border-top: 1px solid var(--border);
+        color: var(--muted-foreground);
+        font-size: .875rem;
+      }
+      .footer-links { display: flex; gap: 1.25rem; }
+      @media (min-width: 768px) {
+        .main-nav, .header-actions { display: flex; }
+        .mobile-controls, .mobile-nav { display: none; }
+        .footer-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+        .footer-bottom { flex-direction: row; }
+      }
+      @media (max-width: 480px) {
+        main { padding-top: 2.25rem; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="/">
+          <img src="https://miaoda-conversation-file.s3cdn.medo.dev/user-9etlw4k6ww00/conv-9etlx04vicqo/20260205/file-9ety2l7msfls.png" alt="Integro Systems Logo" />
+          <span>Integro Systems</span>
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a class="nav-link" href="/">Home</a>
+          <a class="nav-link" href="/?redirect=/services">Services</a>
+          <a class="nav-link" href="/?redirect=/about">About</a>
+          <a class="nav-link" href="/?redirect=/contact">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <button class="theme-toggle" type="button" aria-label="Toggle theme"><span aria-hidden="true">☾</span></button>
+          <a class="button-link" href="/?redirect=/contact">Get Started</a>
+        </div>
+        <div class="mobile-controls">
+          <button class="theme-toggle" type="button" aria-label="Toggle theme"><span aria-hidden="true">☾</span></button>
+          <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-controls="mobile-navigation" aria-expanded="false"><span aria-hidden="true">☰</span></button>
+        </div>
+      </div>
+      <div class="mobile-nav" id="mobile-navigation" hidden>
+        <nav aria-label="Mobile navigation">
+          <a class="nav-link" href="/">Home</a>
+          <a class="nav-link" href="/?redirect=/services">Services</a>
+          <a class="nav-link" href="/?redirect=/about">About</a>
+          <a class="nav-link" href="/?redirect=/contact">Contact</a>
+          <a class="button-link" href="/?redirect=/contact">Get Started</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <div class="intro">
+        <h1>Privacy Policy</h1>
+        <p class="updated">Last Updated: 29 November 2026</p>
+      </div>
+      <article class="document">
+        <section>
+          <h2>1. Introduction</h2>
+          <p>Integro Systems ("Integro", "we", "our", or "us") respects your privacy and is committed to protecting your personal information.</p>
+          <p>This Privacy Policy explains how we collect, use, store and protect information when you visit integrosystems.com, contact us, submit an enquiry, or interact with our website.</p>
+          <p>By using our website, you acknowledge this Privacy Policy.</p>
+        </section>
+        <section>
+          <h2>2. Information We Collect</h2>
+          <p>We may collect the following information:</p>
+          <ul>
+            <li><strong>Contact Information:</strong> Name, email address, phone number and company name.</li>
+            <li><strong>Business Information:</strong> Information you provide through enquiry forms, partnership requests or business communications.</li>
+            <li><strong>Technical Information:</strong> IP address, browser type, device information, website usage and browsing activity.</li>
+            <li><strong>Communication Information:</strong> Messages, enquiries and other information you voluntarily share with us.</li>
+          </ul>
+          <p>We only collect information reasonably necessary for our business and website operations.</p>
+        </section>
+        <section>
+          <h2>3. How We Use Your Information</h2>
+          <p>We may use your information to:</p>
+          <ul>
+            <li>Respond to enquiries and business requests.</li>
+            <li>Provide information about our services and solutions.</li>
+            <li>Communicate with potential and existing clients.</li>
+            <li>Develop business relationships and partnerships.</li>
+            <li>Improve our website, services and user experience.</li>
+            <li>Maintain website security and prevent unauthorized activities.</li>
+            <li>Comply with applicable legal and regulatory requirements.</li>
+          </ul>
+          <p>We will not use your personal information for unrelated purposes without an appropriate legal basis.</p>
+        </section>
+        <section>
+          <h2>4. Cookies and Website Analytics</h2>
+          <p>Our website may use cookies and similar technologies to improve functionality, understand website traffic and enhance user experience.</p>
+          <p>These technologies may collect information about how visitors interact with our website.</p>
+          <p>You can manage or disable cookies through your browser settings. Where required by applicable law, we will request consent before using non-essential cookies.</p>
+        </section>
+        <section>
+          <h2>5. Sharing of Information</h2>
+          <p>We do not sell your personal information.</p>
+          <p>We may share information with trusted third-party service providers when necessary to operate our website, manage communications, provide technical services or support our business operations.</p>
+          <p>We may also disclose information when required by law, regulation or a valid legal request.</p>
+          <p>Any third-party service providers handling personal information on our behalf are expected to apply appropriate confidentiality and security measures.</p>
+        </section>
+        <section>
+          <h2>6. Data Storage and Security</h2>
+          <p>We take reasonable technical and organizational measures to protect personal information against unauthorized access, disclosure, alteration, loss or misuse.</p>
+          <p>Information may be stored or processed using secure third-party hosting, cloud infrastructure and business service providers, which may operate in different countries.</p>
+          <p>We retain personal information only for as long as necessary for the purposes described in this policy or as required by applicable laws.</p>
+        </section>
+        <section>
+          <h2>7. Your Privacy Rights</h2>
+          <p>Depending on applicable laws, you may have the right to:</p>
+          <ul>
+            <li>Request access to your personal information.</li>
+            <li>Request correction or updating of inaccurate information.</li>
+            <li>Request deletion of your personal information.</li>
+            <li>Object to or request restrictions on certain processing activities.</li>
+            <li>Withdraw consent where processing is based on consent.</li>
+          </ul>
+          <p>To exercise these rights, please contact us using the details below.</p>
+        </section>
+        <section>
+          <h2>8. Third-Party Websites</h2>
+          <p>Our website may contain links to external websites or third-party services.</p>
+          <p>Integro Systems is not responsible for the privacy practices, content or security of external websites. We encourage you to review their respective privacy policies.</p>
+        </section>
+        <section>
+          <h2>9. Children's Privacy</h2>
+          <p>Our website and services are intended for businesses and professional audiences. We do not knowingly collect personal information from children through our website.</p>
+        </section>
+        <section>
+          <h2>10. Updates to This Policy</h2>
+          <p>We may update this Privacy Policy from time to time to reflect changes in our business, website practices or applicable legal requirements.</p>
+          <p>Any updates will be published on this page with a revised update date.</p>
+        </section>
+        <section>
+          <h2>11. Contact Us</h2>
+          <p>If you have questions about this Privacy Policy or how your information is handled, please contact us:</p>
+          <p>Integro Systems<br />Website: <a href="https://integrosystems.com">https://integrosystems.com</a><br />Email: <a href="mailto:info@integrosystems.com">info@integrosystems.com</a><br />Address: Amman, Jordan.</p>
+        </section>
+      </article>
+    </main>
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-grid">
+          <div>
+            <a class="brand footer-brand" href="/">
+              <img src="https://miaoda-conversation-file.s3cdn.medo.dev/user-9etlw4k6ww00/conv-9etlx04vicqo/20260205/file-9ety2l7msfls.png" alt="Integro Systems Logo" />
+              <span>Integro Systems</span>
+            </a>
+            <p class="footer-description">Building smart digital solutions for modern businesses across the Middle East.</p>
+          </div>
+          <div class="footer-column">
+            <h2>Quick Links</h2>
+            <ul class="footer-list">
+              <li><a href="/">Home</a></li>
+              <li><a href="/?redirect=/services">Services</a></li>
+              <li><a href="/?redirect=/about">About Us</a></li>
+              <li><a href="/?redirect=/contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h2>Services</h2>
+            <ul class="footer-list">
+              <li>Custom Software</li>
+              <li>Web &amp; Mobile Apps</li>
+              <li>System Integration</li>
+              <li>Digital Transformation</li>
+              <li>DevOps Services</li>
+              <li>UX/UI Consultation</li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h2>Contact</h2>
+            <ul class="footer-list contact-list">
+              <li class="contact-row">
+                <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></svg>
+                <a href="mailto:solutions@integrosystems.com">solutions@integrosystems.com</a>
+              </li>
+              <li class="contact-row">
+                <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 11.19 18a19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.09 3.18 2 2 0 0 1 4.08 1h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.79a2 2 0 0 1-.45 2.11L8.06 8.94a16 16 0 0 0 6 6l1.32-1.27a2 2 0 0 1 2.11-.45c.89.34 1.83.58 2.79.7A2 2 0 0 1 22 16.92z" /></svg>
+                <a href="tel:+966580494810">+966 580 494 810</a>
+              </li>
+              <li class="contact-row">
+                <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 11.19 18a19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.09 3.18 2 2 0 0 1 4.08 1h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.79a2 2 0 0 1-.45 2.11L8.06 8.94a16 16 0 0 0 6 6l1.32-1.27a2 2 0 0 1 2.11-.45c.89.34 1.83.58 2.79.7A2 2 0 0 1 22 16.92z" /></svg>
+                <a href="tel:+201003177960">+20 10 03177960</a>
+              </li>
+              <li class="contact-row">
+                <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" /><circle cx="12" cy="10" r="2.5" /></svg>
+                <div class="locations"><span>Amman, Jordan</span><span>Riyadh, Saudi Arabia</span><span>Cairo, Egypt</span></div>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© <span class="current-year">2026</span> Integro Systems. All rights reserved.</p>
+          <nav class="footer-links" aria-label="Legal">
+            <a href="/privacy-policy/">Privacy Policy</a>
+            <a href="/terms-of-service/">Terms of Service</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+    <script>
+      const currentTheme = document.documentElement.dataset.theme;
+      document.querySelectorAll(".theme-toggle").forEach((button) => {
+        button.querySelector("span").textContent = currentTheme === "dark" ? "☀" : "☾";
+        button.addEventListener("click", () => {
+          const nextTheme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+          document.documentElement.dataset.theme = nextTheme;
+          document.documentElement.classList.toggle("dark", nextTheme === "dark");
+          document.documentElement.style.colorScheme = nextTheme;
+          button.querySelector("span").textContent = nextTheme === "dark" ? "☀" : "☾";
+          try { localStorage.setItem("theme", nextTheme); } catch {}
+          document.querySelectorAll(".theme-toggle").forEach((otherButton) => {
+            otherButton.querySelector("span").textContent = nextTheme === "dark" ? "☀" : "☾";
+          });
+        });
+      });
+      const menuToggle = document.querySelector(".menu-toggle");
+      const mobileNavigation = document.querySelector("#mobile-navigation");
+      menuToggle.addEventListener("click", () => {
+        const isExpanded = menuToggle.getAttribute("aria-expanded") === "true";
+        menuToggle.setAttribute("aria-expanded", String(!isExpanded));
+        mobileNavigation.hidden = isExpanded;
+      });
+      document.querySelectorAll(".current-year").forEach((element) => {
+        element.textContent = new Date().getFullYear();
+      });
+    </script>
+  </body>
+</html>
