@@ -1,0 +1,19 @@
+# Integro Systems
+
+> Integro Systems provides custom software development, system integration, and digital transformation services for enterprises and SMEs across Saudi Arabia and the Middle East.
+
+## Website pages
+
+- [Home](https://integrosystems.com/): Company overview and capabilities.
+- [Services](https://integrosystems.com/services/): Custom software development; web and mobile applications; systems integration and APIs; digital transformation; DevOps; UX/UI consultation. Fintech and Insurtech are listed as example use cases for custom software.
+- [About](https://integrosystems.com/about/): Company overview, mission, vision, and values.
+- [Contact](https://integrosystems.com/contact/): Published contact details and office cities.
+- [Privacy Policy](https://integrosystems.com/privacy-policy/): Website privacy policy.
+- [Terms of Service](https://integrosystems.com/terms-of-service/): Website terms of service.
+
+## Contact
+
+- Email: solutions@integrosystems.com
+- Saudi Arabia: +966 580 494 810; Riyadh
+- Egypt: +20 10 03177960; Cairo
+- Jordan: Amman
