@@ -2,37 +2,26 @@ const root = document.querySelector("#root");
 
 if (root) {
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-  let activeSection = null;
-  let cleanupSection = null;
+  const activeCards = new Map();
 
   const bindServiceCards = () => {
-    const pathname = window.location.pathname.replace(/\/+$/, "") || "/";
-    const heading = pathname === "/"
-      ? [...root.querySelectorAll("main h2")].find(
-          (element) => element.textContent.trim() === "What We Do",
-        )
-      : null;
-    const section = heading?.closest("section") ?? null;
+    root.classList.add("site-card-motion-enabled");
+    const cards = new Set(root.querySelectorAll('[data-slot="card"]'));
 
-    if (section === activeSection) {
-      return;
+    for (const [card, cleanup] of activeCards) {
+      if (!cards.has(card)) {
+        cleanup();
+        activeCards.delete(card);
+      }
     }
-
-    cleanupSection?.();
-    cleanupSection = null;
-    activeSection = section;
-
-    if (!section) {
-      return;
-    }
-
-    section.classList.add("what-we-do-motion");
-    const cards = [...section.querySelectorAll('[data-slot="card"]')];
-    const cleanupCardHandlers = [];
 
     for (const card of cards) {
+      if (activeCards.has(card)) {
+        continue;
+      }
+
       card.classList.add("service-card-motion");
-      const icon = card.querySelector('[data-slot="card-header"] > div:first-child');
+      const icon = card.querySelector(".site-icon");
       icon?.classList.add("service-card-icon-motion");
 
       const updatePointerPosition = (event) => {
@@ -72,7 +61,7 @@ if (root) {
       card.addEventListener("pointerup", releaseTouchState, { passive: true });
       card.addEventListener("pointercancel", releaseTouchState, { passive: true });
 
-      cleanupCardHandlers.push(() => {
+      activeCards.set(card, () => {
         window.clearTimeout(touchReleaseTimer);
         card.removeEventListener("pointermove", updatePointerPosition);
         card.removeEventListener("pointerdown", activateTouchState);
@@ -84,11 +73,6 @@ if (root) {
         card.style.removeProperty("--service-pointer-y");
       });
     }
-
-    cleanupSection = () => {
-      cleanupCardHandlers.forEach((cleanup) => cleanup());
-      section.classList.remove("what-we-do-motion");
-    };
   };
 
   const observer = new MutationObserver(bindServiceCards);

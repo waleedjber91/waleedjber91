@@ -1,19 +1,39 @@
 # Integro Systems
 
-> Integro Systems provides custom software development, system integration, and digital transformation services for enterprises and SMEs across Saudi Arabia and the Middle East.
+> Integro Systems is a software development and technology services company that designs, develops, and customizes digital products, business applications, and industry-focused platforms.
+
+Integro Systems offers both configurable platform foundations and fully customized platform development. Platforms can be configured, extended, and customized for each client's business model, workflows, and market requirements.
+
+Core specializations: FinTech, InsurTech, and Mobility & Automotive.
+
+Regional operations: Saudi Arabia, Jordan, and Egypt.
+
+FinTech solutions are compatible with SAMA requirements and can be configured to support applicable regulatory requirements. Insurance solutions are compatible with Insurance Authority requirements and support relevant integrations required for the target market. These are compatibility statements, not claims of Integro certification, licensing, or regulatory approval.
 
 ## Website pages
 
-- [Home](https://integrosystems.com/): Company overview and capabilities.
-- [Services](https://integrosystems.com/services/): Custom software development; web and mobile applications; systems integration and APIs; digital transformation; DevOps; UX/UI consultation. Fintech and Insurtech are listed as example use cases for custom software.
-- [About](https://integrosystems.com/about/): Company overview, mission, vision, and values.
-- [Contact](https://integrosystems.com/contact/): Published contact details and office cities.
+- [Home](https://integrosystems.com/): Company overview, technology services, industry specializations, solutions, and selected projects.
+- [Services](https://integrosystems.com/services/): Custom software development; web and mobile applications; systems integration and API engineering; digital transformation; DevOps and cloud engineering; UX/UI design.
+- [Solutions](https://integrosystems.com/solutions/): Configurable and customizable digital platforms for financial services, insurance, and mobility businesses.
+- [FinTech Platforms](https://integrosystems.com/solutions/fintech/): Configurable financial technology workflows, integrations, onboarding, and operational platform capabilities.
+- [Insurance Aggregation](https://integrosystems.com/solutions/insurance/): Digital insurance journeys, provider integrations, and insurance aggregation platform capabilities.
+- [Mobility & Automotive](https://integrosystems.com/solutions/mobility-automotive/): Car rental, long-term leasing, limousine operations, fleet management, and vehicle auction workflows.
+- [Our Work](https://integrosystems.com/projects/): Selected software projects in insurance and mobility.
+- [EZinsure](https://integrosystems.com/projects/ezinsure/): Insurance aggregation web and mobile application.
+- [Faddil](https://integrosystems.com/projects/faddil/): Insurance aggregation web and mobile application.
+- [Aljazirah Rent a Car](https://integrosystems.com/projects/aljazirah-rent-a-car/): Vehicle booking and auction platform.
+- [Saham Car Rental](https://integrosystems.com/projects/saham-car-rental/): Vehicle booking and business automation solution.
+- [About](https://integrosystems.com/about/): Company, mission, vision, values, operating approach, and regional operations.
+- [Contact](https://integrosystems.com/contact/): Direct contact by email, phone, LinkedIn, and live chat.
 - [Privacy Policy](https://integrosystems.com/privacy-policy/): Website privacy policy.
 - [Terms of Service](https://integrosystems.com/terms-of-service/): Website terms of service.
 
 ## Contact
 
 - Email: solutions@integrosystems.com
-- Saudi Arabia: +966 580 494 810; Riyadh
-- Egypt: +20 10 03177960; Cairo
-- Jordan: Amman
+- Saudi Arabia: +966 580 494 810
+- Egypt: +20 10 03177960
+- LinkedIn: https://www.linkedin.com/company/integro-systems-jo/?viewAsMember=true
+- Regional presence: Amman, Jordan; Riyadh, Saudi Arabia; Cairo, Egypt.
+- Business hours: Sunday–Thursday, 9:00 AM–6:00 PM KSA time.
+- Technical support: 24/7.

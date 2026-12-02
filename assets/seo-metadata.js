@@ -340,6 +340,8 @@ function removeWhoWeServeCard() {
 }
 
 function updatePage() {
+  if (document.querySelector("#root")?.dataset.specSitePage === "true") return;
+
   const path = normalizedPath(location.pathname);
   const page = pages[path];
   if (!page) {

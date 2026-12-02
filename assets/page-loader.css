@@ -1,0 +1,35 @@
+.site-transition-loader {
+  position: fixed;
+  z-index: 10000;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgb(0 0 0 / 20%);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 180ms ease, visibility 180ms ease;
+}
+
+.site-transition-loader--visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.site-transition-loader__content {
+  display: grid;
+  place-items: center;
+}
+
+.site-transition-loader__content img {
+  display: block;
+  width: min(120px, 35vw);
+  height: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-transition-loader {
+    transition: none;
+  }
+}

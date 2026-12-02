@@ -7,7 +7,8 @@ if (root) {
   const attachNetwork = () => {
     const pathname = window.location.pathname.replace(/\/+$/, "") || "/";
     const hero = pathname === "/"
-      ? root.querySelector("main > div > section:first-child")
+      ? root.querySelector("main .site-page > .site-hero") ||
+        root.querySelector("main > div > section:first-child")
       : null;
 
     if (hero === activeHero) {
